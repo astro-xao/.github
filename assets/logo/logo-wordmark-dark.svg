@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" width="880" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">astro-xao Fusion Horizontal Wordmark (Dark Mode)</title>
+  <desc id="desc">Horizontal brand lockup pairing the luminous astro-xao radio dish and observatory constellation aperture mark with light geometric typography, optimized for dark surfaces.</desc>
+  <defs>
+    <linearGradient id="wmd-ring" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="wmd-pedestal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="wmd-dish" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <linearGradient id="wmd-strut" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="wmd-arc1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="wmd-arc2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.35" />
+    </linearGradient>
+    <radialGradient id="wmd-gold" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="32%" stop-color="#FDE68A" />
+      <stop offset="72%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </radialGradient>
+    <clipPath id="wmd-clip">
+      <circle cx="256" cy="256" r="180" />
+    </clipPath>
+  </defs>
+
+  <!-- Fused Emblem Icon (scaled from 512x512 into 224x224 slot on the left) -->
+  <g transform="translate(20, 16) scale(0.4375)">
+    <g clip-path="url(#wmd-clip)">
+      <polygon
+        points="330,150 158,164 236,112"
+        fill="none"
+        stroke="#7DD3FC"
+        stroke-width="4.2"
+        stroke-opacity="0.82"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M 330,116 C 332.8,138.5 341.5,147.2 364,150 C 341.5,152.8 332.8,161.5 330,184 C 327.2,161.5 318.5,152.8 296,150 C 318.5,147.2 327.2,138.5 330,116 Z"
+        fill="url(#wmd-gold)"
+      />
+      <circle cx="158" cy="164" r="10" fill="#FFFFFF" />
+      <circle cx="236" cy="112" r="8.5" fill="#7DD3FC" />
+      <circle cx="236" cy="112" r="3.8" fill="#FFFFFF" />
+
+      <path d="M 172,324 L 204,324 L 216,368 L 160,368 Z" fill="url(#wmd-pedestal)" />
+      <path d="M 70,376 Q 256,354 442,376" fill="none" stroke="#7DD3FC" stroke-width="7.5" stroke-linecap="round" />
+
+      <g transform="translate(220, 274) rotate(41.5)">
+        <path d="M -36.8,-93.2 A 80,80 0 0,1 36.8,-93.2" fill="none" stroke="url(#wmd-arc2)" stroke-width="10" stroke-linecap="round" />
+        <path d="M -29.8,-65.6 A 53,53 0 0,1 29.8,-65.6" fill="none" stroke="url(#wmd-arc1)" stroke-width="11.5" stroke-linecap="round" />
+        <line x1="-47" y1="45" x2="-9" y2="-13" stroke="url(#wmd-strut)" stroke-width="10" stroke-linecap="round" />
+        <line x1="47" y1="45" x2="9" y2="-13" stroke="url(#wmd-strut)" stroke-width="10" stroke-linecap="round" />
+        <circle cx="0" cy="-22" r="10.5" fill="#38BDF8" />
+        <circle cx="0" cy="-22" r="4.5" fill="#FFFFFF" />
+        <path
+          d="M -92,22 Q 0,78 92,22 A 5.2,5.2 0 0,1 96,29.5 Q 0,122 -96,29.5 A 5.2,5.2 0 0,1 -92,22 Z"
+          fill="url(#wmd-dish)"
+        />
+      </g>
+    </g>
+    <circle cx="256" cy="256" r="185" fill="none" stroke="url(#wmd-ring)" stroke-width="12" />
+  </g>
+
+  <!-- Wordmark Lockup (Dark Mode) -->
+  <text
+    x="266"
+    y="150"
+    fill="#F8FAFC"
+    font-family="'Inter', 'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif"
+    font-weight="700"
+    font-size="112"
+    letter-spacing="-2.5">astro<tspan fill="#94A3B8" font-weight="400">-</tspan><tspan fill="#38BDF8" font-weight="700">xao</tspan></text>
+  <text
+    x="270"
+    y="194"
+    fill="#CBD5E1"
+    font-family="'Inter', 'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif"
+    font-weight="500"
+    font-size="21"
+    letter-spacing="3.6">OPEN-SOURCE ASTRONOMY SOFTWARE</text>
+</svg>

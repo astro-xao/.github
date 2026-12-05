@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">astro-xao Logo — Radio Dish and Observatory Constellation Fusion</title>
+  <desc id="desc">Circular observatory aperture emblem framing a tilted parabolic radio telescope dish grounded on a twilight horizon, beaming cyan signal waves toward a three-star triangulated constellation led by a warm-gold primary guide star.</desc>
+  <defs>
+    <!-- Deep twilight-to-midnight navy background gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091224" />
+      <stop offset="55%" stop-color="#0F1F3A" />
+      <stop offset="100%" stop-color="#193257" />
+    </linearGradient>
+
+    <!-- Inner circular aperture deep-space sky gradient -->
+    <linearGradient id="sky-grad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#07101F" />
+      <stop offset="58%" stop-color="#0F223E" />
+      <stop offset="100%" stop-color="#1A355B" />
+    </linearGradient>
+
+    <!-- Soft twilight horizon glow inside aperture -->
+    <radialGradient id="horizon-glow" cx="50%" cy="78%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="55%" stop-color="#1E3A5F" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0A1628" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Crisp circular aperture ring gradient -->
+    <linearGradient id="ring-grad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Lower horizon ground crescent fill -->
+    <linearGradient id="ground-grad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0A1628" stop-opacity="0.38" />
+    </linearGradient>
+
+    <!-- Architectural dish pedestal gradient -->
+    <linearGradient id="pedestal-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <!-- Sculpted starlight silver-white parabolic reflector dish -->
+    <linearGradient id="dish-grad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <!-- Feed strut metallic-to-cyan gradient -->
+    <linearGradient id="strut-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Cyan signal arc gradients -->
+    <linearGradient id="arc1-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.50" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.50" />
+    </linearGradient>
+    <linearGradient id="arc2-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.28" />
+    </linearGradient>
+
+    <!-- Seamless warm-gold primary guide star gradient & glow -->
+    <radialGradient id="gold-star-grad" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="32%" stop-color="#FDE68A" />
+      <stop offset="72%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </radialGradient>
+    <radialGradient id="gold-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCD34D" stop-opacity="0.52" />
+      <stop offset="52%" stop-color="#FCD34D" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FCD34D" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Secondary star soft glow -->
+    <radialGradient id="star-soft-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Circular aperture interior clip -->
+    <clipPath id="aperture-clip">
+      <circle cx="256" cy="256" r="180" />
+    </clipPath>
+  </defs>
+
+  <!-- 512x512 Square Canvas Background -->
+  <rect width="512" height="512" fill="url(#bg-grad)" />
+
+  <!-- Clipped Observatory Aperture Interior -->
+  <g clip-path="url(#aperture-clip)">
+    <!-- Deep-space sky & twilight horizon glow -->
+    <circle cx="256" cy="256" r="181" fill="url(#sky-grad)" />
+    <circle cx="256" cy="256" r="181" fill="url(#horizon-glow)" />
+
+    <!-- 3-Star Triangulated Constellation (upper sky, generous clearance from signal arcs) -->
+    <polygon
+      points="330,150 158,164 236,112"
+      fill="none"
+      stroke="#7DD3FC"
+      stroke-width="3.6"
+      stroke-opacity="0.74"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Star 1: Warm-Gold Primary Guide Star (#FCD34D) aligned with the dish beam axis -->
+    <circle cx="330" cy="150" r="44" fill="url(#gold-glow)" />
+    <path
+      d="M 330,116 C 332.8,138.5 341.5,147.2 364,150 C 341.5,152.8 332.8,161.5 330,184 C 327.2,161.5 318.5,152.8 296,150 C 318.5,147.2 327.2,138.5 330,116 Z"
+      fill="url(#gold-star-grad)"
+    />
+
+    <!-- Star 2: Secondary Star (Luminous White) -->
+    <circle cx="158" cy="164" r="22" fill="url(#star-soft-glow)" />
+    <circle cx="158" cy="164" r="9.5" fill="#FFFFFF" />
+
+    <!-- Star 3: Tertiary Star (Ice Blue with bright core) -->
+    <circle cx="236" cy="112" r="18" fill="url(#star-soft-glow)" />
+    <circle cx="236" cy="112" r="8" fill="#7DD3FC" />
+    <circle cx="236" cy="112" r="3.8" fill="#FFFFFF" />
+
+    <!-- Minimalist Observatory Dish Pedestal tucked cleanly behind dish vertex down to horizon -->
+    <path
+      d="M 172,324 L 204,324 L 216,368 L 160,368 Z"
+      fill="url(#pedestal-grad)"
+    />
+
+    <!-- Lower Horizon Crescent & Crisp Horizon Arc (cleanly grounds the pedestal base) -->
+    <path d="M 70,376 Q 256,354 442,376 L 442,446 L 70,446 Z" fill="url(#ground-grad)" />
+    <path d="M 70,376 Q 256,354 442,376" fill="none" stroke="#7DD3FC" stroke-width="6.8" stroke-linecap="round" />
+
+    <!-- Parabolic Radio Dish Assembly: tilted +41.5 deg around (220, 274) aimed directly at gold star (330, 150) -->
+    <g transform="translate(220, 274) rotate(41.5)">
+      <!-- Outer cyan radio signal wave -->
+      <path
+        d="M -36.8,-93.2 A 80,80 0 0,1 36.8,-93.2"
+        fill="none"
+        stroke="url(#arc2-grad)"
+        stroke-width="9.5"
+        stroke-linecap="round"
+      />
+
+      <!-- Inner cyan radio signal wave -->
+      <path
+        d="M -29.8,-65.6 A 53,53 0 0,1 29.8,-65.6"
+        fill="none"
+        stroke="url(#arc1-grad)"
+        stroke-width="11"
+        stroke-linecap="round"
+      />
+
+      <!-- Twin converging feed-horn struts -->
+      <line x1="-47" y1="45" x2="-9" y2="-13" stroke="url(#strut-grad)" stroke-width="9.5" stroke-linecap="round" />
+      <line x1="47" y1="45" x2="9" y2="-13" stroke="url(#strut-grad)" stroke-width="9.5" stroke-linecap="round" />
+
+      <!-- Crisp focal feed-horn beacon -->
+      <circle cx="0" cy="-22" r="10" fill="#38BDF8" />
+      <circle cx="0" cy="-22" r="4.5" fill="#FFFFFF" />
+
+      <!-- Sculpted parabolic reflector dish -->
+      <path
+        d="M -92,22
+           Q 0,78 92,22
+           A 5.2,5.2 0 0,1 96,29.5
+           Q 0,122 -96,29.5
+           A 5.2,5.2 0 0,1 -92,22 Z"
+        fill="url(#dish-grad)"
+      />
+    </g>
+  </g>
+
+  <!-- Crisp Circular Observatory Aperture Ring -->
+  <circle cx="256" cy="256" r="185" fill="none" stroke="url(#ring-grad)" stroke-width="11" />
+</svg>

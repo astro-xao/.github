@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">astro-xao Fusion Mark (Light Backgrounds)</title>
+  <desc id="desc">Transparent-background observatory aperture emblem fusing the parabolic radio dish and three-star amber-gold constellation, optimized for light surfaces.</desc>
+  <defs>
+    <linearGradient id="ring-light" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="60%" stop-color="#111A36" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="pedestal-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="dish-light" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020" />
+      <stop offset="60%" stop-color="#111A36" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="strut-light" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <radialGradient id="gold-star-light" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="48%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </radialGradient>
+    <clipPath id="aperture-clip-light">
+      <circle cx="256" cy="256" r="180" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#aperture-clip-light)">
+    <!-- 3-Star Triangulated Constellation -->
+    <polygon
+      points="330,150 158,164 236,112"
+      fill="none"
+      stroke="#0284C7"
+      stroke-width="3.8"
+      stroke-opacity="0.78"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 330,116 C 332.8,138.5 341.5,147.2 364,150 C 341.5,152.8 332.8,161.5 330,184 C 327.2,161.5 318.5,152.8 296,150 C 318.5,147.2 327.2,138.5 330,116 Z"
+      fill="url(#gold-star-light)"
+    />
+    <circle cx="158" cy="164" r="9.5" fill="#0F172A" />
+    <circle cx="236" cy="112" r="8" fill="#0284C7" />
+    <circle cx="236" cy="112" r="3.4" fill="#E0F2FE" />
+
+    <!-- Pedestal & Horizon Arc -->
+    <path d="M 172,324 L 204,324 L 216,368 L 160,368 Z" fill="url(#pedestal-light)" />
+    <path d="M 70,376 Q 256,354 442,376" fill="none" stroke="#0284C7" stroke-width="6.8" stroke-linecap="round" />
+
+    <!-- Parabolic Radio Dish Assembly -->
+    <g transform="translate(220, 274) rotate(41.5)">
+      <path d="M -36.8,-93.2 A 80,80 0 0,1 36.8,-93.2" fill="none" stroke="#2563EB" stroke-opacity="0.78" stroke-width="9.5" stroke-linecap="round" />
+      <path d="M -29.8,-65.6 A 53,53 0 0,1 29.8,-65.6" fill="none" stroke="#0284C7" stroke-width="11" stroke-linecap="round" />
+      <line x1="-47" y1="45" x2="-9" y2="-13" stroke="url(#strut-light)" stroke-width="9.5" stroke-linecap="round" />
+      <line x1="47" y1="45" x2="9" y2="-13" stroke="url(#strut-light)" stroke-width="9.5" stroke-linecap="round" />
+      <circle cx="0" cy="-22" r="10" fill="#0284C7" />
+      <circle cx="0" cy="-22" r="4.2" fill="#E0F2FE" />
+      <path
+        d="M -92,22 Q 0,78 92,22 A 5.2,5.2 0 0,1 96,29.5 Q 0,122 -96,29.5 A 5.2,5.2 0 0,1 -92,22 Z"
+        fill="url(#dish-light)"
+      />
+    </g>
+  </g>
+
+  <circle cx="256" cy="256" r="185" fill="none" stroke="url(#ring-light)" stroke-width="11" />
+</svg>
